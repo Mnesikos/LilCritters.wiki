@@ -1,1 +1,1 @@
-Refer to the [Zawa Wiki](https://github.com/0SoggyMustache0/ZAWA/wiki) for the fundamentals!
+### Refer to the [Zawa Wiki](https://github.com/0SoggyMustache0/ZAWA/wiki) for the fundamentals!
