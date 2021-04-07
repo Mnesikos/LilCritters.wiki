@@ -1,5 +1,5 @@
 ### Summary
-Tufted Deer are tamed with [Ungulate Kibble](https://github.com/Mnesikos/LilCritters/wiki/Ungulate-kibble) and bred with Ungulate Vials.
+Tufted Deer are tamed with [Ungulate Kibble](https://github.com/0SoggyMustache0/ZAWA/wiki/Ungulate-kibble) and bred with Ungulate Vials.
 
 Deer have a [hasty activity level.](https://github.com/0SoggyMustache0/ZAWA/wiki/Activity) 
 
