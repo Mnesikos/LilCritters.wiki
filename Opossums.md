@@ -9,7 +9,7 @@ Opossums will always spawn in hot or warm **grassy and forest** biomes, in group
 ### Care
 Tamed opossums can use the Brush and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Opossums eat a [Small carnivore](https://github.com/0SoggyMustache0/ZAWA/wiki/Small-carnivore-diet) and [Piscivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Piscivore-diet) diet.
+Opossums eat an [Omnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Omnivore-diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 There is one variant for the opossums.
