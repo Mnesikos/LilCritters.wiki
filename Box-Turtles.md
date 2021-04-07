@@ -9,7 +9,7 @@ Box Turtles will always spawn in hot or warm **forest, sandy, and plains** biome
 ### Care
 Tamed turtles can use the Heat Lamp [enrichment.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Turtles eat a [Scavenger-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Scavenger-diet) diet.
+Turtles eat an [Omnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Omnivore-diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 There are four species variants for these penguins.
