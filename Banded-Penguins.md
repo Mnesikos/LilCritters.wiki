@@ -11,7 +11,7 @@ Banded Penguins will always spawn in hot or warm **beach** biomes, in groups of 
 ### Care
 Tamed penguins can use the Brush, Ball, and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Penguins eat an [Aquatic carnivore-type](https://github.com/Mnesikos/LilCritters/wiki/Aquatic_Carnivore_Diet) diet.
+Penguins eat an [Aquatic carnivore-type](https://github.com/Mnesikos/LilCritters/wiki/Aquatic-Carnivore-Diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 There are four species variants for these penguins.
