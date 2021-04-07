@@ -9,7 +9,7 @@ Small Clawed Otters will always spawn in warm or hot **river and beach** biomes,
 ### Care
 Tamed otters can use the Brush and Tire Swing [enrichments.](https://github.com/0SoggyMustache0/ZAWA/wiki/Enrichment)
 
-Small Clawed Otters eat an [Omnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Omnivore-diet) diet.
+Small Clawed Otters eat an [Aquatic carnivore-type](https://github.com/Mnesikos/LilCritters/wiki/Aquatic-Carnivore-Diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
 There are four shade variants for the otters.
