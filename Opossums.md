@@ -15,4 +15,4 @@ Opossums eat an [Omnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Omn
 There is one variant for the opossums.
 
 ### Drops
-Opossums do not have dropped items.
+Opossums have no dropped items.
