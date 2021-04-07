@@ -12,7 +12,7 @@ Tamed turtles can use the Heat Lamp [enrichment.](https://github.com/0SoggyMusta
 Turtles eat an [Omnivore-type](https://github.com/0SoggyMustache0/ZAWA/wiki/Omnivore-diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-There are four species variants for these penguins.
+There are four species variants for these turtles.
 * Variant 0 is the **Common box turtle**.
 * Variant 1 is the **Desert box turtle**.
 * Variant 2 is the **Eastern box turtle**.
