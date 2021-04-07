@@ -14,7 +14,11 @@ Tamed penguins can use the Brush, Ball, and Tire Swing [enrichments.](https://gi
 Penguins eat an [Aquatic carnivore-type](https://github.com/Mnesikos/LilCritters/wiki/Aquatic_Carnivore_Diet) diet.
 
 ### [Variants](https://github.com/0SoggyMustache0/ZAWA/wiki/Variant)
-There are 4 species variation for these penguins; African, Magellanic, Humboldt, and Galapagos.
+There are four species variants for these penguins.
+* Variant 0 is the **Magellanic penguin**. They are pale-footed with pale pink eye markings and black beaks. They have two thin bands of black on their chest.
+* Variant 1 is the **Humboldt penguin**. They are dark-footed with dark pink beak and facial markings. They have one high, thick band of black on their chest.
+* Variant 2 is the **Galapagos penguin**. They are dark-footed with pale pink lower-beak marking. They have two close black bands on their chest.
+* Variant 3 is the **African penguin**. They are dark-footed with dark pink eye markings and black beaks. They have one low, thick band of black on their chest.
 
 ### Drops
 Penguins have no dropped items.
