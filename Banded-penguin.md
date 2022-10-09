@@ -1,7 +1,7 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-Banded penguins are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [coastal desert](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#coastal-desert) biomes. They always spawn in groups of 4-8 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
+Banded penguins are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [coastal desert](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#coastal-desert) biomes. They always spawn in groups of 4-8 penguins. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 
 The penguin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; they will not attack the player. 
