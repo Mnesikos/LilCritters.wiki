@@ -20,16 +20,16 @@ Raccoons are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding)
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-Raccoons have 6 natural variants: VARIANT LIST. These are in-game color variants, not real subspecies.
+Raccoons have 6 natural variants: Capone, Floyd, Nelson, Dillinger, Luciano, and Siegel. These are in-game color variants, not real subspecies.
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="27%">VARIANT</th>
-    <th width="27%">VARIANT</th>
-    <th width="27%">VARIANT</th>
+    <th width="27%">Capone</th>
+    <th width="27%">Floyd</th>
+    <th width="27%">Nelson</th>
     <th width="19%">Baby</th>
   </tr>
   <tr>
@@ -39,9 +39,9 @@ Raccoons have 6 natural variants: VARIANT LIST. These are in-game color variants
     <td rowspan="3"><\img src=""></td>
   </tr>
   <tr>
-    <th width="27%">VARIANT</th>
-    <th width="27%">VARIANT</th>
-    <th width="27%">VARIANT</th>
+    <th width="27%">Dillinger</th>
+    <th width="27%">Luciano</th>
+    <th width="27%">Siegel</th>
   </tr>
   <tr>
     <td><\img src=""></td>
