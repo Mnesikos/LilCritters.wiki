@@ -1,21 +1,24 @@
+
+
+
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-Banded penguins are [[rare|Animal-stats#rarity]] spawns in [[coastal desert|List-of-animals-by-biome#coastal-desert]] biomes. They always spawn in groups of 4-8 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
+Banded penguins are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [coastal desert](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#coastal-desert) biomes. They always spawn in groups of 4-8 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 
-The penguin is a [[slow|Animal-stats#speed]] speed, [[neutral|Animal-stats#temperment]] animal; they will not attack the player. 
+The penguin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; they will not attack the player. 
 
-Banded penguins can be tamed with [[piscivore kibble|Animal-stats#kibble]]. 
+Banded penguins can be tamed with [piscivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
 
 ## Care
 Banded penguins have 4 hearts (8 points) of health, can deal 0.5 hearts of damage, and drop 1 feather upon death. 
 
-Penguins are [[small|Animal-stats#size]] animals with modest food needs. They eat a [[piscivore diet|Animal-stats#diet]], consisting of fish and fish products.
+Penguins are [small](Animal-stats#size) animals with modest food needs. They eat a [piscivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of fish and fish products.
 
-Banded penguins can use the [[ENRICHMENT|Items#ENRICHMENT]] enrichment items. 
+Banded penguins can use the [ENRICHMENT](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#ENRICHMENT) enrichment items. 
 
-ANIMALS are a [[FERTILITY|Animal-breeding]] fertility species, and can be bred with **BREEDING ITEM**. As SIZE-sized animals they have a [[gestation time|Animal-breeding#gestation]] of GESTATION ticks, and give birth to ##### BABY that will take GROWTHDAYS minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
+ANIMALS are a [FERTILITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **BREEDING ITEM**. As SIZE-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of GESTATION ticks, and give birth to ##### BABY that will take GROWTHDAYS minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
