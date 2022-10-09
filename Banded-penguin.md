@@ -1,6 +1,3 @@
-Banded penguin*	Neutral	Piscivore	Small	Medium	Corydoras	1-2
-
-
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
