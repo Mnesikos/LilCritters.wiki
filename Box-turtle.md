@@ -1,5 +1,3 @@
-Box turtle*	Timid	Omnivore	Tiny	Medium	Earthworm	4-5	
-
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
