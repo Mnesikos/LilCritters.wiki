@@ -1,8 +1,7 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-ANIMALS are [[RARITY|Animal-stats#rarity]] spawns in [[BIOME|List-of-animals-by-biome#BIOME]] (SPECIES LIST) and [[BIOME|List-of-animals-by-biome#BIOME]] (SPECIES LIST) biomes. They always spawn in GROUPS of MIN-MAX animals. (Male and females are equally likely to spawn OR ), and (are not OR ) sexually dimorphic.
-
+ANIMALS are [[RARITY|Animal-stats#rarity]] spawns in [[BIOME|List-of-animals-by-biome#BIOME]]. They always spawn in GROUPS of MIN-MAX animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The ANIMAL is a [[SIZE|Animal-stats#speed]] speed, [[TEMPER|Animal-stats#temperment]] animal; TEMPER EXPLAINED. 
 
@@ -21,26 +20,20 @@ ANIMALS are a [[FERTILITY|Animal-breeding]] fertility species, and can be bred w
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-NUMBER species of ANIMAL are represented: SPECIES LIST. 
+ANIMALS have ##### natural variants: VARIANT LIST. These are in-game color variants, not real subspecies.
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th></th>
-    <th width="33%">SPECIES</th>
-    <th width="33%">SPECIES</th>
-    <th width="33%">SPECIES</th>
+    <th width="27%">VARIANT</th>
+    <th width="27%">VARIANT</th>
+    <th width="27%">VARIANT</th>
+    <th width="19%">Baby</th>
   </tr>
   <tr>
-    <th scope="row">Adult</th>
     <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-  </tr>
-  <tr align="center">
-    <th scope="row">Baby</th>
     <td><\img src=""></td>
     <td><\img src=""></td>
     <td><\img src=""></td>
