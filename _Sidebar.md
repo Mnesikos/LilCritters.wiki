@@ -1,3 +1,3 @@
-**[Home](https://github.com/Mnesikos/LilCritters/wiki)**
+## **[[Home]]**
 
-**[Animals](https://github.com/Mnesikos/LilCritters/wiki/Animals)**
+# **[[Animals|Animals listed by attributes]]**
