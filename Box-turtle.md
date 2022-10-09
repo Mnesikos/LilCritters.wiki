@@ -15,7 +15,7 @@ Box turtles are [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#si
 
 Box turtles can use the [heat lamp](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Heat-Lamp), [heat rock](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Heat-Rock), [apple ice treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Apple-Ice-Treat), and [beef ice treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Beef-Ice-Treat) enrichment items. 
 
-Box turtles are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#earthworm**. As tiny-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24,000 ticks, and give birth to 4-5 babies that will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Box turtles are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **[earthworm](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#earthworm)**. As tiny-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24,000 ticks, and give birth to 4-5 babies that will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
