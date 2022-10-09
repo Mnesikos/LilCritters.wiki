@@ -1,8 +1,7 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-ANIMALS are [[RARITY|Animal-stats#rarity]] spawns in [[BIOME|List-of-animals-by-biome#BIOME]] (SPECIES LIST) and [[BIOME|List-of-animals-by-biome#BIOME]] (SPECIES LIST) biomes. They always spawn in GROUPS of MIN-MAX animals. (Male and females are equally likely to spawn OR ), and (are not OR ) sexually dimorphic.
-
+ANIMALS are [[RARITY|Animal-stats#rarity]] spawns in [[BIOME|List-of-animals-by-biome#BIOME]] (SPECIES LIST) and [[BIOME|List-of-animals-by-biome#BIOME]] (SPECIES LIST) biomes. They always spawn in GROUPS of MIN-MAX animals. Male deer are uncommon, and represent only 25% of wild spawns. Male deer can be identified by their small antlers and tusks, while females have neither.
 
 The ANIMAL is a [[SIZE|Animal-stats#speed]] speed, [[TEMPER|Animal-stats#temperment]] animal; TEMPER EXPLAINED. 
 
