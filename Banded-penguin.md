@@ -1,6 +1,3 @@
-
-
-
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
