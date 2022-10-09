@@ -1,19 +1,19 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-ANIMALS are [[RARITY|Animal-stats#rarity]] spawns in [[BIOME|List-of-animals-by-biome#BIOME]] (SPECIES LIST) and [[BIOME|List-of-animals-by-biome#BIOME]] (SPECIES LIST) biomes. They always spawn in GROUPS of MIN-MAX animals. (Male and females are equally likely to spawn OR ), and (are not OR ) sexually dimorphic.
+Banded penguins are [[rare|Animal-stats#rarity]] spawns in [[coastal desert|List-of-animals-by-biome#coastal-desert]] biomes. They always spawn in groups of 4-8 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 
-The ANIMAL is a [[SIZE|Animal-stats#speed]] speed, [[TEMPER|Animal-stats#temperment]] animal; TEMPER EXPLAINED. 
+The penguin is a [[slow|Animal-stats#speed]] speed, [[neutral|Animal-stats#temperment]] animal; they will not attack the player. 
 
-ANIMALS can be tamed with [[KIBBLE kibble|Animal-stats#kibble]]. 
+Banded penguins can be tamed with [[piscivore kibble|Animal-stats#kibble]]. 
 
 ## Care
-ANIMALS have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts of damage, and drop ##### [[ITEM|Items#ITEM]], #### ITEM, and ##### ITEM upon death. 
+Banded penguins have 4 hearts (8 points) of health, can deal 0.5 hearts of damage, and drop 1 feather upon death. 
 
-ANIMALS are [[SIZE|Animal-stats#size]] animals with SIZE food needs. They eat a [[DIET diet|Animal-stats#diet]], consisting of DIET EXPLAINED.
+Penguins are [[small|Animal-stats#size]] animals with modest food needs. They eat a [[piscivore diet|Animal-stats#diet]], consisting of fish and fish products.
 
-ANIMALS can use the [[ENRICHMENT|Items#ENRICHMENT]] enrichment items. 
+Banded penguins can use the [[ENRICHMENT|Items#ENRICHMENT]] enrichment items. 
 
 ANIMALS are a [[FERTILITY|Animal-breeding]] fertility species, and can be bred with **BREEDING ITEM**. As SIZE-sized animals they have a [[gestation time|Animal-breeding#gestation]] of GESTATION ticks, and give birth to ##### BABY that will take GROWTHDAYS minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
