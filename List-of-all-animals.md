@@ -1,5 +1,3 @@
-Species variants of animals are listed, but not captive-bred colors.
-
 ## Lil' Critters
 * [[Banded penguin]] (African penguin, Galapagos penguin, humboldt penguin, magellanic penguin)
 * [[Box turtle]] (Eastern box turtle, desert box turtle, Florida box turtle, Gulf Coast box turtle, Three-toed box turtle)
