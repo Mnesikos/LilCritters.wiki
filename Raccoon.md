@@ -1,27 +1,26 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-ANIMALS are [RARITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [BIOME](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#BIOME) biomes. They always spawn in GROUPS of MIN-MAX animals. Male and females are equally likely to spawn, and sexually dimorphic.
+Raccoons are [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [temperate forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) biomes. They always spawn in groups of 2-4 animals. Male and females are equally likely to spawn, and sexually dimorphic.
 
+The raccoon is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; they will acknowledge players, but not attack them unless hit. 
 
-The ANIMAL is a [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [TEMPER](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; TEMPER EXPLAINED. 
-
-ANIMALS can be tamed with [KIBBLE kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
+Raccoons can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
 
 ## Care
-ANIMALS have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts of damage, and drop ##### [ITEM](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#ITEM), #### ITEM, and ##### ITEM upon death. 
+Raccoons have 5 hearts (10 points) of health, can deal 1 hearts of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#small-meat) upon death. 
 
-ANIMALS are [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with SIZE food needs. They eat a [DIET diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of DIET EXPLAINED.
+Raccoons are [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with moderate food needs. They eat a [scavenger diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet).
 
-ANIMALS can use the [ENRICHMENT](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#ENRICHMENT) enrichment items. 
+Raccoons can use the [branch](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Branch), [rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Rope), [scented ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scented-Ball), [tire swing](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Tire-Swing), [puzzle feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Puzzle-Feeder), and [apple ice treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Apple-Ice-Treat) enrichment items. 
 
-ANIMALS are a [FERTILITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **BREEDING ITEM**. As SIZE-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of GESTATION ticks, and give birth to ##### BABY that will take GROWTHDAYS minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Raccoons are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **[small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#small-meat)**. As small-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks, and give birth to 2-3 babies that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-ANIMALS have ##### natural variants: VARIANT LIST. These are in-game color variants, not real subspecies.
+Raccoons have 6 natural variants: VARIANT LIST. These are in-game color variants, not real subspecies.
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
@@ -35,6 +34,16 @@ ANIMALS have ##### natural variants: VARIANT LIST. These are in-game color varia
   </tr>
   <tr>
     <td><\img src=""></td>
+    <td><\img src=""></td>
+    <td><\img src=""></td>
+    <td rowspan="3"><\img src=""></td>
+  </tr>
+  <tr>
+    <th width="27%">VARIANT</th>
+    <th width="27%">VARIANT</th>
+    <th width="27%">VARIANT</th>
+  </tr>
+  <tr>
     <td><\img src=""></td>
     <td><\img src=""></td>
     <td><\img src=""></td>
