@@ -12,7 +12,7 @@ Skunks have 5 hearts (10 points) of health, can deal 1 hearts of damage, and dro
 
 Skunks are [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with moderate food needs. They eat a [scavenger diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet).
 
-Skunks can use the [Scented Ball, Scratching Post, Puzzle Feeder, Snow Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items# Scented Ball, Scratching Post, Puzzle Feeder, Snow Sprinkler) enrichment items. 
+Skunks can use the [scented ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scented-Ball), [scratching post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post), [puzzle feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Puzzle-Feeder), and [snow sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Snow-Sprinkler) enrichment items. 
 
 Skunks are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with an **egg**. As small-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks, and give birth to 2-3 babies that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
@@ -27,7 +27,6 @@ Two species of skunk are represented: striped skunk and hooded skunk.
 
 <table style="table-layout:fixed;">
   <tr>
-    <th></th>
     <th width="33%">Striped</th>
     <th width="33%">Hooded</th>
     <th width="33%">Baby</th>
