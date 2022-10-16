@@ -1,3 +1,7 @@
+Species variants of animals are listed, but not captive-bred colors.
+
+> Red links (aka missing pages) indicate the animal is not yet released! Question marks are possible species variants that may be planned but are also not yet released.
+
 ## Lil' Critters 1.0.0
 * [[Banded penguin]] (African penguin, Galapagos penguin, humboldt penguin, magellanic penguin)
 * [[Bearded dragon]]
@@ -8,7 +12,7 @@
 * [[Dwarf crocodile]]
 * [[Guinea pig]]
 * [[Horned lizard]]
-* [[Opossum]] (Virginia opossum, ???)
+* [[Opossum]] (Virginia opossum, common opossum, southern white-eared opossum)
 * [[Pumpkin toadlet]]
 * [[Raccoon]]
 * [[Rusty spotted cat]]
