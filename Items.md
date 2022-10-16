@@ -1,0 +1,2 @@
+## Animal drops
+### [[Mystery snail]]
