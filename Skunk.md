@@ -1,7 +1,7 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-Skunks are [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [dry grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland) and [temperate forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) biomes. They always spawn in groups of 1-2 animals. Male and females are equally likely to spawn, and sexually dimorphic.
+Skunks are [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [dry grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland) and [temperate forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) biomes. They always spawn in groups of 1-2 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The skunk is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; they are wary of the player and will flee from them on sight until cornered or captured. 
 
