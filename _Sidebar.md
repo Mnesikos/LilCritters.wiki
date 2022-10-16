@@ -1,3 +1,6 @@
-## **[[Home]]**
+### **[[Home]]**
 
-# **[[Animals|Animals listed by attributes]]**
+## **[[Animals|Animals listed by attributes]]**
+
+### **[[Items]]**
+- [[Mystery snail|Items#mystery snail]]
