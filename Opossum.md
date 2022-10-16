@@ -1,7 +1,7 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-Opossums are [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [wet forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) (Virginia) biomes. They always spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
+Opossums are [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [wet forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) (Virginia) and [temperate forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) (common, southern white-eared) biomes. They always spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The opossum is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; they are wary of the player and will flee from them on sight until cornered or captured. 
 
@@ -20,17 +20,21 @@ Opossums are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding)
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-One species of opossum are represented: Virginia opossum. 
+Three species of opossum are represented: Virginia, common, and southern white-eared. 
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="50%">Virginia</th>
-    <th width="50%">Baby</th>
+    <th width="25%">Virginia</th>
+    <th width="25%">Common</th>
+    <th width="25%">Southern white-eared</th>
+    <th width="25%">Baby</th>
   </tr>
   <tr>
+    <td><\img src=""></td>
+    <td><\img src=""></td>
     <td><\img src=""></td>
     <td><\img src=""></td>
   </tr>
