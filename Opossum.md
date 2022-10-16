@@ -14,7 +14,7 @@ Opossums are [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size
 
 Opossums can use the [branch](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Branch), [rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Rope), [scented ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scented-Ball), [tire swing](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Tire-Swing), [puzzle feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Puzzle-Feeder), and [apple ice treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Apple-Ice-Treat) enrichment items. 
 
-Opossums are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with an **egg**. As small-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks, and give birth to 4-5 babies that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Opossums are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with a **[[mystery snail|Items#mystery_snail]]**. As small-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks, and give birth to 4-5 babies that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
