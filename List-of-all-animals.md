@@ -18,7 +18,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Rusty spotted cat]]
 * [[Skunk]] (hooded skunk, striped skunk, ???)
 * [[Small clawed otter]]
-* [[Tree monitor]] (???)
+* [[Tree monitor]] (emerald tree monitor, blue tree monitor, yellow tree monitor, black tree monitor)
 * [[Tree squirrel]] (eastern fox squirrel, eastern gray squirrel, Eurasian red squirrel, forest giant squirrel, Mexican gray squirrel, Prevost's squirrel, ???)
 * [[Tufted deer]]
 
