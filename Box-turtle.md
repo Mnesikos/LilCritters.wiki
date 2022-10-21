@@ -4,7 +4,7 @@
 Box turtles are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [temperate forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) (eastern, three-toed), [wet forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) (Florida, Gulf Coast), and [dry grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland) (desert) biomes. They always spawn in groups of 1-3 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 
-The turtle is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; they are wary of the player and will flee from them on sight until cornered or captured. 
+The turtle is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they are wary of the player and will flee from them on sight until cornered or captured. 
 
 Box turtles can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
 
