@@ -1,40 +1,47 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-ANIMALS are [RARITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [BIOME](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#BIOME) biomes. They always spawn in GROUPS of MIN-MAX animals. Male deer are uncommon, and represent only 25% of wild spawns. Male deer can be identified by their small antlers and tusks, while females have neither.
+Tufted deer are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [temperate alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-alpine) biomes. They always spawn in groups of 1-2 animals. Male deer are uncommon, and represent only 25% of wild spawns. Male deer can be identified by their small antlers and tusks, while females have neither.
 
+The tufted deer is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal. 
 
-The ANIMAL is a [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [TEMPER](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; TEMPER EXPLAINED. 
-
-ANIMALS can be tamed with [KIBBLE kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
+Tufted deer can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
 
 ## Care
-ANIMALS have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts of damage, and drop ##### [ITEM](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#ITEM), #### ITEM, and ##### ITEM upon death. 
+Tufted deer have 8 hearts (16 points) of health, can deal 1 heart of damage, and drop 2 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#small-meat), and 1 bone upon death. 
 
-ANIMALS are [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with SIZE food needs. They eat a [DIET diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of DIET EXPLAINED.
+Tufted deer are [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with moderate food needs. They eat a [ruminant diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet).
 
-ANIMALS can use the [ENRICHMENT](https://github.com/ZAWA-Evolved/ZAWA/wiki/) enrichment items. 
+Tufted deer can use the [scented ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#scented-ball), [hanging browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#hanging-browse), [salt lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#salt-lick), and [apple ice treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#apple-ice-treat) enrichment items. 
 
-ANIMALS are a [FERTILITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **BREEDING ITEM**. As SIZE-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of GESTATION ticks, and give birth to ##### BABY that will take GROWTHDAYS minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Tufted deer are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **sweet berries**. As medium-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks, and give birth to 1 fawn that will take 4 2/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-ANIMALS have ##### natural variants: VARIANT LIST. These are in-game color variants, not real subspecies.
+Tufted deer have 5 natural variants: pi dan, hotpot, baozi, dim sum, and char siu. These are in-game color variants, not real subspecies.
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="27%">VARIANT</th>
-    <th width="27%">VARIANT</th>
-    <th width="27%">VARIANT</th>
-    <th width="19%">Baby</th>
+    <th width="33%">Pi dan</th>
+    <th width="33%">Hotpot</th>
+    <th width="33%">Baozi</th>
   </tr>
   <tr>
     <td><\img src=""></td>
+    <td><\img src=""></td>
+    <td><\img src=""></td>
+  </tr>
+<tr>
+    <th width="33%">Dim sum</th>
+    <th width="33%">Char siu</th>
+    <th width="33%">Baby</th>
+  </tr>
+  <tr>
     <td><\img src=""></td>
     <td><\img src=""></td>
     <td><\img src=""></td>
