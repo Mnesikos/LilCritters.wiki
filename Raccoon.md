@@ -3,7 +3,7 @@
 ## Spawning and taming
 Raccoons are [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [temperate forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) biomes. They always spawn in groups of 2-4 animals. Male and females are equally likely to spawn, and sexually dimorphic.
 
-The raccoon is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; they will acknowledge players, but not attack them unless hit. 
+The raccoon is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they will acknowledge players, but not attack them unless hit. 
 
 Raccoons can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
 
@@ -12,9 +12,9 @@ Raccoons have 5 hearts (10 points) of health, can deal 1 hearts of damage, and d
 
 Raccoons are [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with moderate food needs. They eat a [scavenger diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet).
 
-Raccoons can use the [branch](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Branch), [rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Rope), [scented ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scented-Ball), [tire swing](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Tire-Swing), [puzzle feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Puzzle-Feeder), and [apple ice treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Apple-Ice-Treat) enrichment items. 
+Raccoons can use the [branch](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Branch), [rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Rope), [scented ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scented-Ball), [tire swing](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Tire-Swing), [puzzle feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Puzzle-Feeder), and [apple ice treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Apple-Ice-Treat) enrichment items. 
 
-Raccoons are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **[small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#small-meat)**. As small-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks, and give birth to 2-3 babies that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Raccoons are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **[raw small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#small-meat)**. As small-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks, and give birth to 2-3 babies that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
