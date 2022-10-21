@@ -4,7 +4,7 @@
 Tree monitors are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [wet rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) biomes. They always spawn in groups of 1-2 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 
-The tree monitor is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal. 
+The tree monitor is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal. 
 
 Tree monitors can be tamed with [insectivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
 
@@ -21,7 +21,7 @@ Tree monitors are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-br
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-Tree monitors have 4 natural variants: emerald, blue, yellow, and black. These are in-game color variants, and real subspecies.
+Tree monitors have 4 natural variants: emerald tree monitor, blue tree monitor, yellow tree monitor, and black tree monitor. These are in-game color variants, but are also real subspecies. *(In-game species implementation TBD!)*
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
