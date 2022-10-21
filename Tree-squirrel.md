@@ -1,27 +1,26 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-ANIMALS are [RARITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [BIOME](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#BIOME) (SPECIES LIST) and [BIOME](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#BIOME) (SPECIES LIST) biomes. They always spawn in GROUPS of MIN-MAX animals. Male and females are equally likely to spawn, and are (not) sexually dimorphic.
+Tree squirrels are [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [temperate forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) (eastern grey, Mexican grey, eastern fox, eurasian red) and [deep rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest) (Prevost's), and [wet rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) (forest giant) biomes. They always spawn in groups of 1-3 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
+The tree squirrel is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal. 
 
-The ANIMAL is a [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [TEMPER](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; TEMPER EXPLAINED. 
-
-ANIMALS can be tamed with [KIBBLE kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
+Tree squirrels can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
 
 ## Care
-ANIMALS have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts of damage, and drop ##### [ITEM](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#ITEM), #### ITEM, and ##### ITEM upon death. 
+Tree squirrels have 2 hearts (4 points) of health, can deal 0.5 hearts of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#small-meat) upon death. 
 
-ANIMALS are [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with SIZE food needs. They eat a [DIET diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of DIET EXPLAINED.
+Tree squirrels are [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with miniscule food needs. They eat an [omnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet).
 
-ANIMALS can use the [ENRICHMENT](https://github.com/ZAWA-Evolved/ZAWA/wiki/) enrichment items. 
+Tree squirrels can use the [branch](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#branch), [rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#rope), [scented ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#scented-ball), and [puzzle feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#puzzle-feeder) enrichment items. 
 
-ANIMALS are a [FERTILITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **BREEDING ITEM**. As SIZE-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of GESTATION ticks, and give birth to ##### BABY that will take GROWTHDAYS minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Tree squirrels are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **pumpkin seeds**. As tiny-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24,000 ticks, and give birth to 4-5 pups that will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-NUMBER species of ANIMAL are represented: SPECIES LIST. 
+Six species of tree squirrel are represented: eastern grey squirrel, Mexican grey squirrel, eastern fox squirrel, Eurasian red squirrel, Prevost's squirrel, and forest giant squirrel. 
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
@@ -29,9 +28,27 @@ NUMBER species of ANIMAL are represented: SPECIES LIST.
 <table style="table-layout:fixed;">
   <tr>
     <th></th>
-    <th width="33%">SPECIES</th>
-    <th width="33%">SPECIES</th>
-    <th width="33%">SPECIES</th>
+    <th width="33%">Eastern grey</th>
+    <th width="33%">Mexican grey</th>
+    <th width="33%">Eastern fox</th>
+  </tr>
+  <tr>
+    <th scope="row">Adult</th>
+    <td><\img src=""></td>
+    <td><\img src=""></td>
+    <td><\img src=""></td>
+  </tr>
+  <tr align="center">
+    <th scope="row">Baby</th>
+    <td><\img src=""></td>
+    <td><\img src=""></td>
+    <td><\img src=""></td>
+  </tr>
+<tr>
+    <th></th>
+    <th width="33%">Eurasian red</th>
+    <th width="33%">Prevost's</th>
+    <th width="33%">Forest giant</th>
   </tr>
   <tr>
     <th scope="row">Adult</th>
