@@ -38,6 +38,7 @@ Small-clawed otters have 4 natural variants: Carson, Cousteau, Earle, and Hass. 
     <td><\img src=""></td>
     <td><\img src=""></td>
     <td><\img src=""></td>
+    <td><\img src=""></td>
   </tr>
 </table>
 
