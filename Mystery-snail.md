@@ -3,7 +3,7 @@
 ## Spawning and taming
 Mystery snails are [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [dry rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) and [fast fresh water](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#fast-fresh-water) biomes in groups of 2-6. 
 
-As [ambient](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size), [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animals they can be [picked up](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#bare-hand-capture) with a right click without issue. 
+As [ambient](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size), [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals they can be [picked up](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#bare-hand-capture) with a right click without issue. 
 
 Mystery snails cannot be tamed, but are still perfect for your exhibits anyways! As [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed animals, it won't be hard to catch them.
 
