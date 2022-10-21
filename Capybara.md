@@ -3,7 +3,7 @@
 ## Spawning and taming
 Capybaras are [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [dry rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) biomes. They always spawn in groups of 3-6 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
-The capybara is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; they will not attack the player unless their young are threatened. 
+The capybara is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they will not attack the player unless their young are threatened. 
 
 Capybaras can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
 
