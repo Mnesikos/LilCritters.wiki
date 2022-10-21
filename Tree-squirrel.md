@@ -1,10 +1,10 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-ANIMALS are [RARITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [BIOME](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#BIOME) (SPECIES LIST) and [BIOME](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#BIOME) (SPECIES LIST) biomes. They always spawn in GROUPS of MIN-MAX animals. Male and females are equally likely to spawn, and sexually dimorphic.
+ANIMALS are [RARITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [BIOME](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#BIOME) (SPECIES LIST) and [BIOME](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#BIOME) (SPECIES LIST) biomes. They always spawn in GROUPS of MIN-MAX animals. Male and females are equally likely to spawn, and are (not) sexually dimorphic.
 
 
-The ANIMAL is a [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [TEMPER](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperment) animal; TEMPER EXPLAINED. 
+The ANIMAL is a [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [TEMPER](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; TEMPER EXPLAINED. 
 
 ANIMALS can be tamed with [KIBBLE kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble). 
 
@@ -13,7 +13,7 @@ ANIMALS have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts of 
 
 ANIMALS are [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with SIZE food needs. They eat a [DIET diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of DIET EXPLAINED.
 
-ANIMALS can use the [ENRICHMENT](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#ENRICHMENT) enrichment items. 
+ANIMALS can use the [ENRICHMENT](https://github.com/ZAWA-Evolved/ZAWA/wiki/) enrichment items. 
 
 ANIMALS are a [FERTILITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **BREEDING ITEM**. As SIZE-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of GESTATION ticks, and give birth to ##### BABY that will take GROWTHDAYS minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
