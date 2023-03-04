@@ -2,16 +2,7 @@
 ```java
 package com.github.mnesikos.lilcritters.entity;
 
-import net.minecraft.entity.AgeableEntity;
-import net.minecraft.entity.EntityType;
-import net.minecraft.entity.ai.attributes.AttributeModifierMap;
-import net.minecraft.entity.ai.attributes.Attributes;
-import net.minecraft.world.World;
-import net.minecraft.world.server.ServerWorld;
-import org.zawamod.zawa.world.entity.animal.ZawaBaseEntity;
-import org.zawamod.zawa.world.entity.animal.ZawaLandEntity;
-
-import javax.annotation.Nullable;
+...
 
 public class TreeSquirrelEntity extends ZawaLandEntity {
     public TreeSquirrelEntity (EntityType<? extends ZawaBaseEntity> type, World world) {
@@ -35,11 +26,7 @@ public class TreeSquirrelEntity extends ZawaLandEntity {
 ```java
 package com.github.mnesikos.lilcritters.client.model;
 
-import com.github.mnesikos.lilcritters.entity.TreeSquirrelEntity;
-import com.google.common.collect.ImmutableList;
-import net.minecraft.client.renderer.model.ModelRenderer;
-import net.minecraft.entity.Entity;
-import org.zawamod.zawa.client.model.ZawaBaseModel;
+...
 
 public abstract class TreeSquirrelModel extends ZawaBaseModel<TreeSquirrelEntity> {
     private Iterable<ModelRenderer> parts;
@@ -92,14 +79,7 @@ public abstract class TreeSquirrelModel extends ZawaBaseModel<TreeSquirrelEntity
 ```java
 package com.github.mnesikos.lilcritters.client.render.entity;
 
-import com.github.mnesikos.lilcritters.LilCritters;
-import com.github.mnesikos.lilcritters.client.model.TreeSquirrelModel;
-import com.github.mnesikos.lilcritters.entity.TreeSquirrelEntity;
-import com.mojang.blaze3d.matrix.MatrixStack;
-import net.minecraft.client.renderer.IRenderTypeBuffer;
-import net.minecraft.client.renderer.entity.EntityRendererManager;
-import net.minecraft.util.ResourceLocation;
-import org.zawamod.zawa.client.renderer.entity.ZawaMobRenderer;
+...
 
 public class TreeSquirrelRenderer extends ZawaMobRenderer<TreeSquirrelEntity, TreeSquirrelModel> {
     private final TreeSquirrelModel adultModel;
