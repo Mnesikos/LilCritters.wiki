@@ -1,28 +1,33 @@
 ## Entity Class
-1. Create a new Java Class in your entity package. The naming convention here is SpeciesEntity, for example the tree squirrel in Lil' Critters is `TreeSquirrelEntity`.
-   - Full roster zoo animals should extend one of the following ZAWA classes: `ZawaLandEntity`, `ZawaFlyingEntity`, `ZawaSemiAquaticEntity`, or `ZawaAquaticEntity`.
-   - Ambients should extend: `ZawaAmbientFishEntity`, `ZawaAmbientFlyingEntity`, or `ZawaAmbientLandEntity`.
-   - The full first line should now read like `public class TreeSquirrelEntity extends ZawaLandEntity`
-2. Test
 
 ```java
 package com.github.mnesikos.lilcritters.entity;
 
 ...
 
+/* 
+ * Full roster zoo animals should extend one of the following ZAWA classes: ZawaLandEntity, ZawaFlyingEntity, ZawaSemiAquaticEntity, or ZawaAquaticEntity
+ * Ambients should extend: ZawaAmbientFishEntity, ZawaAmbientFlyingEntity, or ZawaAmbientLandEntity
+ */ 
 public class TreeSquirrelEntity extends ZawaLandEntity {
     public TreeSquirrelEntity (EntityType<? extends ZawaBaseEntity> type, World world) {
         super(type, world);
     }
 
+    /* 
+     * Create your entity's movement speed, max health, and attack damage. Flying entities will need to add flying speed, and swimming entities will need swim speed.
+     */
     public static AttributeModifierMap.MutableAttribute registerAttributes() {
         return createMobAttributes().add(Attributes.MOVEMENT_SPEED, 0.3F).add(Attributes.MAX_HEALTH, 4.0).add(Attributes.ATTACK_DAMAGE, 1.0);
     }
 
+    /* 
+     * If following the guide on discord, your TREE_SQUIRREL equivalent won't exist yet.
+     */ 
     @Nullable
     @Override
     public AgeableEntity getBreedOffspring(ServerWorld world, AgeableEntity entity) {
-        return null;
+        return LCEntities.TREE_SQUIRREL.get().create(world);
     }
 }
 
