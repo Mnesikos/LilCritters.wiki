@@ -1,4 +1,10 @@
 ## Entity Class
+1. Create a new Java Class in your entity package. The naming convention here is SpeciesEntity, for example the tree squirrel in Lil' Critters is `TreeSquirrelEntity`.
+   - Full roster zoo animals should extend one of the following ZAWA classes: `ZawaLandEntity`, `ZawaFlyingEntity`, `ZawaSemiAquaticEntity`, or `ZawaAquaticEntity`.
+   - Ambients should extend: `ZawaAmbientFishEntity`, `ZawaAmbientFlyingEntity`, or `ZawaAmbientLandEntity`.
+   - The full first line should now read like `public class TreeSquirrelEntity extends ZawaLandEntity`
+2. Test
+
 ```java
 package com.github.mnesikos.lilcritters.entity;
 
