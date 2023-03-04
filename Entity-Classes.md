@@ -15,7 +15,7 @@ public class TreeSquirrelEntity extends ZawaLandEntity {
     }
 
     /* 
-     * Create your entity's movement speed, max health, and attack damage. Flying entities will need to add flying speed, and swimming entities will need swim speed.
+     * Create your entity's movement speed, max health, and attack damage. Flying entities will need to add flying speed.
      */
     public static AttributeModifierMap.MutableAttribute registerAttributes() {
         return createMobAttributes().add(Attributes.MOVEMENT_SPEED, 0.3F).add(Attributes.MAX_HEALTH, 4.0).add(Attributes.ATTACK_DAMAGE, 1.0);
