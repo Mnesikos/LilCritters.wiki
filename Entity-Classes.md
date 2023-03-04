@@ -125,11 +125,6 @@ public class TreeSquirrelRenderer extends ZawaMobRenderer<TreeSquirrelEntity, Tr
     }
 
     @Override
-    protected void scale(TreeSquirrelEntity entity, MatrixStack matrixStack, float partialTickTime) {
-        super.scale(entity, matrixStack, partialTickTime);
-    }
-
-    @Override
     public void setupAdultTextures(TreeSquirrelEntity entity) {
         int variantCount = entity.getTotalVariants();
         adultTextures = new ResourceLocation[variantCount];
