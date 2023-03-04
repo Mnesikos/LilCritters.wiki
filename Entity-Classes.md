@@ -39,12 +39,20 @@ package com.github.mnesikos.lilcritters.client.model;
 
 ...
 
+/*
+ * To save space and time, I will only be showing 1 piece from my model.
+ * Copy and paste from your model's Java export into the appropriate sections.
+ */
+@OnlyIn(Dist.CLIENT)
 public abstract class TreeSquirrelModel extends ZawaBaseModel<TreeSquirrelEntity> {
+// Your export will not have ZawaModelRenderer pieces, rename that part of each line to match this.
+    protected ZawaModelRenderer body;
     private Iterable<ModelRenderer> parts;
 
+// "body" should be your main body piece that everything is parented to.
     public Iterable<ModelRenderer> parts() {
         if (this.parts == null) {
-            this.parts = ImmutableList.of(/*TODO*/);
+            this.parts = ImmutableList.of(body);
         }
 
         return this.parts;
@@ -52,6 +60,13 @@ public abstract class TreeSquirrelModel extends ZawaBaseModel<TreeSquirrelEntity
 
     public static class Adult extends TreeSquirrelModel {
         public Adult() {
+// Depending on the version of your java export, names might not match. Rename them to match what I have here.
+            this.texWidth = 96;
+            this.texHeight = 64;
+            this.body = new ZawaModelRenderer(this, 21, 0);
+            this.body.setPos(0.0F, 19.7F, -2.5F);
+            this.body.addBox(-3.0F, -3.5F, -4.0F, 6, 7, 8, 0.0F);
+// make sure to add the line below
             this.saveBase();
         }
 
@@ -69,6 +84,7 @@ public abstract class TreeSquirrelModel extends ZawaBaseModel<TreeSquirrelEntity
 
     public static class Child extends TreeSquirrelModel {
         public Child() {
+// My squirrel does not have a child model, only include this Child class if yours has one.
             this.saveBase();
         }
 
