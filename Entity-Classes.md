@@ -3,8 +3,6 @@
 ```java
 package com.github.mnesikos.lilcritters.entity;
 
-...
-
 /* 
  * Full roster zoo animals should extend one of the following ZAWA classes: ZawaLandEntity, ZawaFlyingEntity, ZawaSemiAquaticEntity, or ZawaAquaticEntity
  * Ambients should extend: ZawaAmbientFishEntity, ZawaAmbientFlyingEntity, or ZawaAmbientLandEntity
@@ -36,8 +34,6 @@ public class TreeSquirrelEntity extends ZawaLandEntity {
 ## Entity's Model Class
 ```java
 package com.github.mnesikos.lilcritters.client.model;
-
-...
 
 /*
  * To save space and time, I will only be showing 1 piece from my model.
@@ -105,8 +101,6 @@ public abstract class TreeSquirrelModel extends ZawaBaseModel<TreeSquirrelEntity
 ## Entity's Renderer Class
 ```java
 package com.github.mnesikos.lilcritters.client.render.entity;
-
-...
 
 public class TreeSquirrelRenderer extends ZawaMobRenderer<TreeSquirrelEntity, TreeSquirrelModel> {
     private final TreeSquirrelModel adultModel;
