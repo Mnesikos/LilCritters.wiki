@@ -8,7 +8,7 @@ package com.github.mnesikos.lilcritters.entity;
  * Ambients should extend: ZawaAmbientFishEntity, ZawaAmbientFlyingEntity, or ZawaAmbientLandEntity
  */ 
 public class TreeSquirrelEntity extends ZawaLandEntity {
-    public TreeSquirrelEntity (EntityType<? extends ZawaBaseEntity> type, World world) {
+    public TreeSquirrelEntity(EntityType<? extends ZawaBaseEntity> type, World world) {
         super(type, world);
     }
 
@@ -106,7 +106,7 @@ public class TreeSquirrelRenderer extends ZawaMobRenderer<TreeSquirrelEntity, Tr
     private final TreeSquirrelModel adultModel;
     private final TreeSquirrelModel babyModel;
 
-    public TreeSquirrelRenderer (EntityRendererManager rendererManager) {
+    public TreeSquirrelRenderer(EntityRendererManager rendererManager) {
         super(rendererManager, new TreeSquirrelModel.Adult(), 1.0F);
         adultModel = model;
         babyModel = new TreeSquirrelModel.Child();
