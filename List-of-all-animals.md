@@ -6,7 +6,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Banded penguin]] (African penguin, Galapagos penguin, humboldt penguin, magellanic penguin)
 * [[Bearded dragon]]
 * [[Box turtle]] (Eastern box turtle, desert box turtle, Florida box turtle, Gulf Coast box turtle, Three-toed box turtle)
-* [[Bullfrog]] (???)
+* [[Bullfrog]] (Indian bullfrog, American bullfrog, African bullfrog)
 * [[Capybara]]
 * [[Chipmunk]] (???)
 * [[Dart frog]]
