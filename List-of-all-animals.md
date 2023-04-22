@@ -9,15 +9,19 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Bullfrog]] (???)
 * [[Capybara]]
 * [[Chipmunk]] (???)
+* [[Dart frog]]
 * [[Dwarf crocodile]]
 * [[Guinea pig]]
 * [[Horned lizard]]
 * [[Opossum]] (Virginia opossum, common opossum, southern white-eared opossum)
+* [[Pacman frog]]
 * [[Pumpkin toadlet]]
 * [[Raccoon]]
 * [[Rusty spotted cat]]
 * [[Skunk]] (hooded skunk, striped skunk, ???)
+* [[Slider turtle]]
 * [[Small clawed otter]]
+* [[Tomato frog]]
 * [[Tree monitor]] (emerald tree monitor, blue tree monitor, yellow tree monitor, black tree monitor)
 * [[Tree squirrel]] (eastern fox squirrel, eastern gray squirrel, Eurasian red squirrel, forest giant squirrel, Mexican gray squirrel, Prevost's squirrel, ???)
 * [[Tufted deer]]
