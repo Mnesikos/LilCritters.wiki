@@ -20,7 +20,7 @@ Pacman frogs are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-bre
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-Pacman frogs have 8 natural variants: green, ornate, chocolate, coffee, albino, pikachu, matcha, and samurai blue. These are in-game color variants, not real subspecies.
+Pacman frogs have 4 natural variants: green, ornate, chocolate, and coffee. Albino, pikachu, matcha, and samurai blue are captive-bred variants and do not spawn naturally. These are in-game color variants, not real subspecies.
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
