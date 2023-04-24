@@ -36,11 +36,11 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098314-17c0c084-2dc6-4ba0-9ddf-ea8f2a354c7e.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098585-304037b3-a2e1-4667-9e6b-350470537a8b.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098605-1d48b62f-a09f-4a9a-9d31-cdec9c865732.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098631-1404db1d-d1a3-46ed-a34f-7947c3e47602.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098641-06a53e85-e6c0-487a-8ddd-ae26aba410e6.png"></td>
   </tr>
   <tr align="center">
     <th scope="row">♀</th>
@@ -62,11 +62,11 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098858-2da09946-db57-43e6-8b2d-5b08e8529a46.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098873-d8b61d05-398a-4c07-ac8a-00610b2cd7a3.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098882-1f736b8a-c5d0-4b83-abb2-8bb5842d347f.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098897-396144ba-a22a-4d62-b759-34f4ddc1bef5.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234098910-ee93e7d7-2c2e-463b-bf8b-9e664814764c.png"></td>
   </tr>
   <tr align="center">
     <th scope="row">♀</th>
@@ -88,11 +88,11 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
     <th width="20%">Chinese</th>
   </tr>
   <tr>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099101-30d1e188-b6d4-4a92-aab7-279c5642ced5.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099111-c04498c9-cf31-479a-b8fa-de740dcbccb7.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099122-e79d309f-d08a-4251-95c0-ed2504ed0043.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099138-36612b95-3bcf-4a1d-b5b3-4c4eaa87b9a1.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099154-02a79f77-08b6-437c-84af-e544c0130f93.png"></td>
   </tr>
 
 
@@ -104,11 +104,11 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
     <th width="20%">Southern Vietnamese</th>
   </tr>
   <tr>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099198-4133ed2f-8e7d-4e43-bd49-3c85fa4b635a.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099205-5076aa21-10ae-40b3-9c2e-20755138d1b5.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099218-f789bf61-3a97-4dbe-9588-02692aa9ce88.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099231-266aa3e2-0855-4f3c-8792-90cec7a22e0d.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099245-c93f1b15-ffcc-40c4-8b04-ab0380e3c9b6.png"></td>
   </tr>
 
 
@@ -121,9 +121,9 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
   </tr>
   <tr>
     <td></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099261-981cca1a-5785-418e-94db-62633abdae0e.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099274-24162e54-22ad-4de4-b43d-9f3a287d189a.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234099292-acdb7beb-774a-4e9b-a8cf-7c8015df1015.png"></td>
     <td></td>
   </tr>
 </table>
