@@ -24,3 +24,31 @@ Pacman frogs have 8 natural variants: green, ornate, chocolate, coffee, albino, 
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table>
+  <tr>
+    <th width="25%">Green</th>
+    <th width="25%">Ornate</th>
+    <th width="25%">Chocolate</th>
+    <th width="25%">Coffee</th>
+  </tr>
+  <tr>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234103934-f5993308-13a6-4a50-9d03-3131dec421e3.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234103942-298d8bef-2d67-45ee-ab2d-f7e517203061.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234103948-5683b019-556d-452a-9229-c47110b0f751.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234103963-4b23e5df-76b1-46cd-855a-b853b3ff9850.png"></td>
+  </tr>
+
+  <tr>
+    <th width="25%">Albino</th>
+    <th width="25%">Pikachu</th>
+    <th width="25%">Matcha</th>
+    <th width="25%">Samurai blue</th>
+  </tr>
+  <tr>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234103989-ae84ffff-d51b-4e7e-91f7-c9249c1fcf4e.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234104005-42375819-e5df-4cb7-b604-31c11681266b.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234104011-ee6c59b0-72eb-4592-9123-fe40c67bc0c9.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234104021-40db1115-8b6b-4cfb-aa04-b86ffa187e35.png"></td>
+  </tr>
+</table>
