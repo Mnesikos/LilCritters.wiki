@@ -20,7 +20,7 @@ Pond sliders are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breed
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-Pond sliders have 3 natural variants: red-eared, cumberland, and yellow-bellied; and 3 captive-bred variants: Rio Grande, albino, and charcoal. These are in-game color variants of real subspecies.
+Pond sliders have 3 natural variants: red-eared, cumberland, and yellow-bellied. Rio Grande, albino, and charcoal are captive-bred variants and do not spawn naturally. These are in-game color variants of real subspecies.
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
