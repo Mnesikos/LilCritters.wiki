@@ -5,7 +5,7 @@ Species variants of animals are listed, but not captive-bred colors.
 ## Lil' Critters 1.0.0
 * [[Banded penguin]] (African penguin, Galapagos penguin, humboldt penguin, magellanic penguin)
 * [[Bearded dragon]]
-* [[Box turtle]] (Eastern box turtle, desert box turtle, Florida box turtle, Gulf Coast box turtle, Three-toed box turtle)
+* [[Box turtle]] (Eastern box turtle, desert box turtle, Florida box turtle, Gulf Coast box turtle, Three-toed box turtle, ornate box turtle, Mexican box turtle, Yucatan box turtle, spotted box turtle, Coahuilan box turtle, amboina box turtle, yellow-headed box turtle, Bourret's box turtle, Vietnamese three-striped box turtle, Chinese box turtle, Indochinese box turtle, McCord's box turtle, keeled box turtle, Pan's box turtle, southern Vietnamese box turtle, golden coin box turtle, yunnan box turtle, Zhou's box turtle)
 * [[Bullfrog]] (Indian bullfrog, American bullfrog, African bullfrog)
 * [[Capybara]]
 * [[Chipmunk]] (???)
