@@ -15,11 +15,11 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Horned lizard]]
 * [[Opossum]] (Virginia opossum, common opossum, southern white-eared opossum)
 * [[Pacman frog]]
+* [[Pond slider]]
 * [[Pumpkin toadlet]]
 * [[Raccoon]]
 * [[Rusty spotted cat]]
 * [[Skunk]] (hooded skunk, striped skunk, ???)
-* [[Slider turtle]]
 * [[Small clawed otter]]
 * [[Tomato frog]]
 * [[Tree monitor]] (emerald tree monitor, blue tree monitor, yellow tree monitor, black tree monitor)
