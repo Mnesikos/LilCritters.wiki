@@ -127,6 +127,3 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
     <td></td>
   </tr>
 </table>
-
-
-<!-- *Variant images by discord user Gianluca Zanna#0063* -->
