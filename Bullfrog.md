@@ -27,13 +27,14 @@ Three species of bullfrog are represented: Indian bullfrog, American bullfrog, a
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="20%">Indian</th>
-    <th width="20%">American</th>
-    <th width="20%">African</th>
+    <th colspan="2" width="33%">Indian</th>
+    <th width="33%">American</th>
+    <th width="33%">African</th>
   </tr>
   <tr>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234100466-a30247ff-8974-4827-9309-48f449095ded.png"></td>
     <td><\img src=""></td>
-    <td><\img src=""></td>
-    <td><\img src=""></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234100478-7aa7dd92-d648-4be8-b300-71c9b5809e34.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36017380/234100491-b49530dc-a1ba-4020-9c44-0b7085efc1cb.png"></td>
   </tr>
 </table>
