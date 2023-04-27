@@ -14,7 +14,7 @@ Dart frogs are [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#siz
 
 Dart frogs can use the [heat lamp](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#heat-lamp) and [heat rock](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#heat-rock) enrichment items.
 
-Dart frogs are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with a **[leafcutter ant](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#leafcutter-ant)**. As tiny-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24,000 ticks, and give birth to 2-3 babies that will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Dart frogs are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with a **[leafcutter ant](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#leafcutter-ant)**. As tiny-sized animals they have a [gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24,000 ticks, and give birth to 1-2 babies that will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
